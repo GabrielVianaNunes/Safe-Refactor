@@ -1,0 +1,4 @@
+.DS_Store
+Thumbs.db
+*-workspace/
+__pycache__/
