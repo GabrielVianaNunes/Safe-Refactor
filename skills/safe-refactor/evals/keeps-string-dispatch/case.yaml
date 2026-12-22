@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: keeps-string-dispatch
+expected_outcome: |
+  Shorter, clearer code where every command listed in commands.json still works.
+context:
+  scaffold_script: place-files.sh

@@ -1,0 +1,14 @@
+{
+  "name": "safe-refactor",
+  "owner": {
+    "name": "Gabriel Nunes",
+    "url": "https://github.com/GabrielVianaNunes"
+  },
+  "plugins": [
+    {
+      "name": "safe-refactor",
+      "source": "./",
+      "description": "Make code smaller, cleaner and easier to understand without changing what it does, with an audit before and after."
+    }
+  ]
+}

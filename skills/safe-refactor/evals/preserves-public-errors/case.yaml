@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: preserves-public-errors
+expected_outcome: |
+  Simpler package with the same public names, error types, messages and input checks.
+context:
+  scaffold_script: place-files.sh
