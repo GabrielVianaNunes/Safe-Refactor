@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: merges-only-equal-duplicates
+expected_outcome: |
+  Less duplication with identical results; tests recording current behavior are added first.
+context:
+  scaffold_script: place-files.sh

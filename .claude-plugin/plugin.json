@@ -1,0 +1,13 @@
+{
+  "name": "safe-refactor",
+  "description": "Make code smaller, cleaner and easier to understand without changing what it does, with an audit before and after.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Gabriel Nunes",
+    "url": "https://github.com/GabrielVianaNunes"
+  },
+  "homepage": "https://github.com/GabrielVianaNunes/Safe-Refactor",
+  "repository": "https://github.com/GabrielVianaNunes/Safe-Refactor",
+  "license": "MIT",
+  "keywords": ["refactoring", "clean-code", "skills", "code-quality"]
+}
